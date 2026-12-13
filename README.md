@@ -1,6 +1,7 @@
 # SQL Exploratory Data Analysis Project
 
 Welcome to my SQL Exploratory Data Analysis Project! 
+
 🔍 I'm **Evgeniia Vildeis**, a **junior data analyst** with a passion for turning raw data into clear insights. This repository is my hands-on work from the [The Complete SQL Bootcamp (30 Hours): Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/) course by **Baraa Khatib Salkini** (**Data With Baraa**), where I explore the data step by step: the tables and their structure, the date ranges, the key business numbers, and the top performers.
 
 ---
