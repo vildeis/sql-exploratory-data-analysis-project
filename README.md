@@ -11,5 +11,7 @@ Let's connect! You can find me on [LinkedIn](https://www.linkedin.com/in/vildeis
 
 The project has two parts, and the SQL scripts follow them:
 
+![Project Roadmap](docs/Project%20Roadmap.png)
+
 - **Exploratory Data Analysis (EDA)**, scripts `01` to `06`: getting to know the data, from the tables and dates to the key metrics and top performers.
 - **Advanced Analytics**, scripts `07` to `13`: trends, running totals, performance, part-to-whole comparisons, and segmentation. Two reports close the project: one for customers and one for products.
